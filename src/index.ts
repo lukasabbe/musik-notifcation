@@ -52,7 +52,9 @@ type Donator = {
 setInterval(
     async () => {
         const data = await getDonations();
+        if (!data) return;
         for (const donation of data.donators) {
+            if (!donation) continue;
             if(hasMessage(donation.name)) continue
             const embed = new EmbedBuilder()
                 .setColor("#10c935")
