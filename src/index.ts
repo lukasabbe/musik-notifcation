@@ -60,7 +60,7 @@ setInterval(
             if(hasMessage(donation.name)) continue
             const embed = new EmbedBuilder()
                 .setColor("#10c935")
-                .setTitle(`Tack så mycket till \`${donation.name}\` som har donerat ${donation.amount}! Totalt har vi nu samlat ihop ${data.amount} kr!`)
+                .setTitle(`Tack så mycket till \`${donation.name}\` som har donerat ${donation.amount} kr! Totalt har vi nu samlat ihop ${data.amount} kr!`)
                 .setTimestamp();
             addMessage(donation.name)
             webhookClient.send({embeds: [embed]})
