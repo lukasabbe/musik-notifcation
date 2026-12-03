@@ -55,6 +55,8 @@ setInterval(
         if (!data) return;
         for (const donation of data.donators) {
             if (!donation) continue;
+            if (!donation.amount) continue;
+            if (!donation.name) continue;
             if(hasMessage(donation.name)) continue
             const embed = new EmbedBuilder()
                 .setColor("#10c935")
